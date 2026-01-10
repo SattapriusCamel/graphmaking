@@ -10,7 +10,7 @@ print(marks_perc)
 
 def marks_line_chart():
     plt.plot(lightmusicmembers, marksonmidterms)
-    plt.title('Light Music Members Marks on Mid Terms Graph')
+    plt.title('Light Music Club Members Marks on Mid Terms Graph')
     plt.xlabel("Member's name")
     plt.ylabel("Member's mark")
     plt.show()
